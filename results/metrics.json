@@ -1,0 +1,96 @@
+{
+  "split": {
+    "train_days": 3172,
+    "validation_days": 732,
+    "test_days": 977,
+    "test_start": "2020-09-15",
+    "test_end": "2024-08-02"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs_run": {
+    "LSTM on prices": [
+      58,
+      60,
+      50
+    ],
+    "LSTM on returns": [
+      38,
+      10,
+      38
+    ]
+  },
+  "results": {
+    "1_day": {
+      "Naive (last price)": {
+        "rmse": 4.83,
+        "rmse_by_seed": [
+          4.83
+        ],
+        "mape": 1.26
+      },
+      "Drift": {
+        "rmse": 4.83,
+        "rmse_by_seed": [
+          4.83
+        ],
+        "mape": 1.26
+      },
+      "LSTM on prices": {
+        "rmse": 207.03,
+        "rmse_by_seed": [
+          207.53,
+          206.02,
+          207.55
+        ],
+        "mape": 63.86
+      },
+      "LSTM on returns": {
+        "rmse": 4.84,
+        "rmse_by_seed": [
+          4.85,
+          4.83,
+          4.84
+        ],
+        "mape": 1.26
+      }
+    },
+    "30_day": {
+      "Naive (last price)": {
+        "rmse": 23.33,
+        "rmse_by_seed": [
+          23.33
+        ],
+        "mape": 6.34
+      },
+      "Drift": {
+        "rmse": 22.55,
+        "rmse_by_seed": [
+          22.55
+        ],
+        "mape": 6.18
+      },
+      "LSTM on prices": {
+        "rmse": 232.7,
+        "rmse_by_seed": [
+          234.23,
+          230.48,
+          233.4
+        ],
+        "mape": 72.75
+      },
+      "LSTM on returns": {
+        "rmse": 22.4,
+        "rmse_by_seed": [
+          22.66,
+          22.15,
+          22.39
+        ],
+        "mape": 6.13
+      }
+    }
+  }
+}
